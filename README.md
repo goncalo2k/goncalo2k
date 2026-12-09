@@ -1,4 +1,4 @@
-👋 Hi, there! My name's Gonçalo Miranda and I'm currently a Software Engineer @ Deloitte. Also a Master's student @ ISCTE and alumni @ FEUP. 😃
+👋 Hi, there! My name's Gonçalo Miranda and I'm currently a Software Engineer @ McKinsey & Company. Alumni @ FEUP, ISCTE. Prev. Deloitte 😃
 
 
 # 💻 Tech Stack:
